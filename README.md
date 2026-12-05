@@ -1,5 +1,5 @@
 # Machine Learning & SHAP Explainability on scRNA-seq Oligodendrocytes (GSE287310)
-
+[[https://zenodo.org/badge/DOI/10.5281/zenodo.24852301.svg]](https://doi.org/10.5281/zenodo.24852301)
 ## Overview
 This repository demonstrates an end-to-end bioinformatics and interpretable machine learning pipeline applied to single-cell RNA-seq data (**NCBI GEO: GSE287310**). Specifically, we extract normalized gene expression profiles of spinal cord **Oligodendrocytes** comparing *Serpina3n* conditional knockout (`Serpina3n_cKO`) against EAE controls (`Ctrl_MOG`), perform statistical feature selection, train a Random Forest classifier, and interpret key predictive genes using **SHAP (SHapley Additive exPlanations)**.
 
